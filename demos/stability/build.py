@@ -1304,7 +1304,7 @@ def lyapunov_plot():
 
 # the Earth-Moon mass ratio, the Routh value, and the time of the flow whose multipliers are drawn,
 # half a revolution of the primaries, nondimensional
-MU_EM = 0.01215058
+MU_EM = 0.01215058560962404
 MU_ROUTH = (1 - math.sqrt(23 / 27)) / 2
 ROUTH_TIME = math.pi
 # the cells of the two panels in px of the plot, whose box on the slide is 880 by 840 px with 56 px
