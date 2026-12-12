@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repository is a talk made with Tycho Talk, the tool of the Beeson group for talks as HTML slides on reveal.js. Its deck is the page `index.html`, displayed with the theme in the `theme/` folder and edited in the browser with the URL parameter `edit`.
+This repository is a talk made with tycho.talk, the tool of the Beeson group for talks as HTML slides on reveal.js. Its deck is the page `index.html`, displayed with the theme in the `theme/` folder and edited in the browser with the URL parameter `edit`.
 
 ## Hard invariants
 Hard invariants are never traded away for other goals. When a change would break one, stop and ask the person you work for.
