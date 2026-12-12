@@ -1,6 +1,6 @@
 // Screenshots of the correction and continuation scenes, taken with headless Chrome at 730 by 880 at a
 // device scale of 2, i.e. at the size of the lean viewers of slides 11 to 14, with the chrome hidden as
-// on the slides. One PNG is taken per shot of STORYBOARD.md and per value of the clock, into shots/.
+// on the slides. One PNG is taken per shot and per value of the clock, into shots/.
 // A line is printed for each PNG with its controls, its frame, and the caption of the page, and the
 // PNGs are listed with these captions in shots/INDEX.md.
 //

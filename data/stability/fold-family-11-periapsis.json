@@ -1,5 +1,5 @@
 {
-  "readme": "Family 11 at periapsis (mu = 0.5, theta0 = 0) continued by pseudo-arclength through its fold in e, from e = 0.45 before the fold to e = 0.4505 past it. Each point is a member of period 2 pi in true anomaly with the initial state (x0, 0, 0, 0, ydot0, 0) in the rotating-pulsating frame at theta = 0. tangent_e is the e component of the unit tangent of the curve in (x0, ydot0, e), positive before the fold and negative past it. The other fields are those of family-11-periapsis.json, described in README.md.",
+  "readme": "Family 11 at periapsis (mu = 0.5, theta0 = 0) continued by pseudo-arclength through its fold in e, from e = 0.45 before the fold to e = 0.4505 past it. Each point is a member of period 2 pi in true anomaly with the initial state (x0, 0, 0, 0, ydot0, 0) in the rotating-pulsating frame at theta = 0. tangent_e is the e component of the unit tangent of the curve in (x0, ydot0, e), positive before the fold and negative past it. The other fields are those of family-11-periapsis.json.",
   "family": 11,
   "branch": "periapsis",
   "mu": 0.5,

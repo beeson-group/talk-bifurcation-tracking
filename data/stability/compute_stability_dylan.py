@@ -12,7 +12,7 @@ compute_member_stability() as well.
 
 The files family-<family>-<branch>.json, fold-family-11-periapsis.json, members.json, and marks.json
 are written next to this script. Run it with the Python of the DyLAN workspace and the vestini/master
-builds on PYTHONPATH, as data/README.md shows.
+builds on PYTHONPATH.
 """
 
 import cmath
@@ -407,7 +407,6 @@ def main():
             documents[(family_number, branch)] = document
             members = document["members"]
             header = {key: value for key, value in document.items() if key != "members"}
-            header = {"readme": "Fields, units, and frame are described in README.md next to this file.", **header}
             write_members_document(HERE / f"family-{family_number}-{branch}.json", header, members)
             marks["branches"][f"{family_number}-{branch}"] = {
                 "members": len(members),
@@ -442,7 +441,7 @@ def main():
             "from e = 0.45 before the fold to e = 0.4505 past it. Each point is a member of period 2 pi in true "
             "anomaly with the initial state (x0, 0, 0, 0, ydot0, 0) in the rotating-pulsating frame at theta = 0. "
             "tangent_e is the e component of the unit tangent of the curve in (x0, ydot0, e), positive before the "
-            "fold and negative past it. The other fields are those of family-11-periapsis.json, described in README.md."
+            "fold and negative past it. The other fields are those of family-11-periapsis.json."
         ),
         "family": 11,
         "branch": "periapsis",
@@ -460,7 +459,7 @@ def main():
             "is (x, y, z, xdot, ydot, zdot) in the rotating-pulsating frame, nondimensional, at the epoch theta = "
             "theta0 = 0, with the velocity as the derivative with respect to the true anomaly theta. Each period is "
             "in true anomaly and equals 2 pi, i.e. one revolution of the primary and the secondary. The units are "
-            "those of the CSV files of the TyCHO Broucke example. Fields are described in README.md."
+            "those of the CSV files of the TyCHO Broucke example."
         ),
         "family_11_periapsis": {
             "mu": MASS_RATIO_COPENHAGEN,

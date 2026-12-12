@@ -7,7 +7,7 @@ eccentricities of the script (0, 0.1, 0.3, and 0.5), family 7A is continued in t
 x0, and ydot0 of every member, the orbit of every member in the rotating-pulsating frame resampled
 to POINTS points by arc length from its start, and Broucke's rows of Tables 13 and 15. It is read
 by draw_bridge.py, which does not import DyLAN. Run it with the venv of DyLAN and the builds of
-vestini/master on the path, as given in figures/README.md.
+vestini/master on the path.
 """
 
 import json

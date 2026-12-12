@@ -6,7 +6,7 @@ mass ratios, and the eccentricity targets and steps. It calls walk_branch() for 
 continuation, coefficients_of_member() for the stability coefficients, and branch_tracks() for
 the conversion to the five frames. The archive it writes is read by draw_dylan_figures.py, which
 does not import DyLAN. Run it with the venv of DyLAN and the builds of vestini/master on the
-path, as given in figures/README.md.
+path.
 
 For each family and branch, the drawn members (about 25, as in the demonstration script) are
 stored in the five frames, together with the trace (e, a1, a2, region) of every other member.

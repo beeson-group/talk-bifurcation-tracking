@@ -7,7 +7,7 @@ members is the minimum-norm Newton step in (x0, ydot0, e) that zeroes (y, xdot) 
 four references in the ER3BP at e = 0.3 are compared with EllipticPeriodicOrbit solves from the
 circular seed, with two spacecraft revolutions for the Lyapunov case, whose circular seed has the
 period pi. The members of family 11 at a tabulated e are compared with the CSV of the Broucke page. Run it
-with the Python of DyLAN and the PYTHONPATH of README.md, after build.py has written runs.json.
+with the Python of DyLAN, after build.py has written runs.json.
 """
 
 import json
