@@ -6,7 +6,7 @@ Run it with pytycho from the tycho checkout,
 
 which writes correction.html, correction.tys, and correction.tyd, the same three files of the
 continuation scene, and runs.json, the members and the runs that check_dylan.py checks against
-DyLAN. STORYBOARD.md describes what each scene shows. Every orbit is computed here by corrector.py.
+DyLAN. Every orbit is computed here by corrector.py.
 """
 
 from __future__ import annotations

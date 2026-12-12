@@ -6,7 +6,7 @@ generate_lyapunov_family(), takes the stability coefficients and indices of ever
 collect_family_stability(), and finds the Jacobi constant of the Lyapunov-to-halo bifurcation with
 find_bifurcation_energy(). The drawn orbits are the members chosen as in draw_orbit_family(), each
 integrated over one period with RK4 as there. Run it with the venv of DyLAN and the builds of
-vestini/master on the path, as given in data/README.md:
+vestini/master on the path:
 
     <python of DyLAN> data/lyapunov/lyapunov_family_dylan.py data/lyapunov/l1-lyapunov.json
 
