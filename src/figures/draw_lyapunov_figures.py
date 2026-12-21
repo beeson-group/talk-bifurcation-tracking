@@ -10,7 +10,7 @@ mode until every color has a contrast of 3:1 with the background of the slide. T
 figure of the demonstration script is drawn in the deck as the plot of block id="lyapunov", written
 by demos/stability/build.py. The script does not import DyLAN. Run it as
 
-    uv run --with matplotlib,numpy python figures/draw_lyapunov_figures.py data/lyapunov/l1-lyapunov.json figures/dylan
+    uv run --with matplotlib,numpy python src/figures/draw_lyapunov_figures.py data/lyapunov/l1-lyapunov.json figures/dylan
 
 which writes lyapunov-l1-orbits-dark.png and lyapunov-l1-orbits-light.png.
 """

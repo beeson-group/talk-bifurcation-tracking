@@ -11,7 +11,7 @@ half-period shooting, with the ER3BP and the RK54 of PyDyLAN, and its members ar
 compute_member_stability() as well.
 
 The files family-<family>-<branch>.json, fold-family-11-periapsis.json, members.json, and marks.json
-are written next to this script. Run it with the Python of the DyLAN workspace and the vestini/master
+are written to ../../../data/stability. Run it with the Python of the DyLAN workspace and the vestini/master
 builds on PYTHONPATH.
 """
 
@@ -38,7 +38,7 @@ from broucke_1969_support import (
     walk_branch,
 )
 
-HERE = pathlib.Path(__file__).resolve().parent
+HERE = pathlib.Path(__file__).resolve().parents[3] / "data" / "stability"
 TYCHO_CSV_DIRECTORY = pathlib.Path("/Users/claudiovestini/git/tycho/code/examples/broucke/data")
 PERIOD = 2.0 * math.pi
 

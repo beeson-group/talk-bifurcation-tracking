@@ -15,7 +15,7 @@ A page is split into panels at the blank bands between them, first into rows and
 into columns, and PANELS gives the frame and the eccentricity of each panel in reading order.
 Run it from anywhere as
 
-    uv run --with pymupdf,pillow,numpy python figures/crop_broucke.py <papers folder> <output folder>
+    uv run --with pymupdf,pillow,numpy python src/figures/crop_broucke.py <papers folder> <output folder>
 
 where the papers folder holds broucke-1969-stability.pdf and broucke-1969-periodic-orbits.pdf.
 """

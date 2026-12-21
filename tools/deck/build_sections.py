@@ -174,7 +174,7 @@ CALL_STEPS = [6, 3, 4, 6, 5, 1]
 
 
 def code(talk: Path) -> str:
-    lines = (talk / "data/pydylan_calls_dylan.py").read_text(encoding="utf-8").splitlines()
+    lines = (talk / "src/data/pydylan_calls_dylan.py").read_text(encoding="utf-8").splitlines()
     if lines and lines[0].startswith('"""'):
         lines = lines[1:]
     while lines and not lines[0].strip():
@@ -182,7 +182,7 @@ def code(talk: Path) -> str:
     body = next(k for k, line in enumerate(lines) if line.strip() and not line.startswith(("import ", "from ")))
     kept = lines[:body] + [line for line in lines[body:] if line.strip()]
     if sum(1 for line in kept if line.strip()) != sum(CALL_STEPS):
-        raise SystemExit(f"data/pydylan_calls_dylan.py has {sum(1 for line in kept if line.strip())} lines of code, and the steps {CALL_STEPS} are written for {sum(CALL_STEPS)}")
+        raise SystemExit(f"src/data/pydylan_calls_dylan.py has {sum(1 for line in kept if line.strip())} lines of code, and the steps {CALL_STEPS} are written for {sum(CALL_STEPS)}")
     out: list[str] = []
     ranges = []
     for size in CALL_STEPS:

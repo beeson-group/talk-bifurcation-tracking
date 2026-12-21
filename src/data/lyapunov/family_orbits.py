@@ -11,7 +11,7 @@ branches, the northern one with z0 > 0 and its mirror image under z -> -z. Every
 member is kept. Points are (x - x_L1, y, z) divided by the largest |y| of the family, nondimensional.
 The script does not import DyLAN. Run it as
 
-    uv run --with numpy,scipy python data/lyapunov/family_orbits.py data/lyapunov/l1-lyapunov.json --deck index.html
+    uv run --with numpy,scipy python src/data/lyapunov/family_orbits.py data/lyapunov/l1-lyapunov.json --deck index.html
 
 which writes data/lyapunov/l1-family-orbits.json and the block id="family-orbits" of the deck.
 """

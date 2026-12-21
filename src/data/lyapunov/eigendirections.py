@@ -13,7 +13,7 @@ v of M = Phi(T). By Floquet's theorem, Phi(t) v = exp(alpha t) P(t) v. Hence eac
 period T. The orbit and the directions are drawn in the projection (x, y, ydot) of the planar state,
 with ydot scaled by VELOCITY_SCALE, and each direction is normalized in this projection. Run it as
 
-    uv run --with numpy,scipy python data/lyapunov/eigendirections.py data/lyapunov/l1-lyapunov.json --deck index.html
+    uv run --with numpy,scipy python src/data/lyapunov/eigendirections.py data/lyapunov/l1-lyapunov.json --deck index.html
 
 which writes data/lyapunov/l1-eigendirections.json and the block id="eigendirections" of the deck,
 read by the bundle of src/bundle.ts.

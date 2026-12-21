@@ -153,7 +153,7 @@ html[data-theme="light"] { --member-1: #c4c2bb; --member-2: #aeaca5; --member-3:
   </aside>
 </section>
 
-<!-- 2, about 40 s. families 7, 8, and 11 from backdrops/broucke-families.js as a pair of frames, in
+<!-- 2, about 40 s. families 7, 8, and 11 from src/backdrops/broucke-families.js as a pair of frames, in
      two boxes 960 px wide that meet at x = 960. at the left the rotating-pulsating frame, without the
      apoapsis members above e = 0.6, and at the right the barycentric inertial frame. both frames are
      cut to every other member, i.e. the records with thin=1, since the bands where many members
@@ -162,8 +162,8 @@ html[data-theme="light"] { --member-1: #c4c2bb; --member-2: #aeaca5; --member-3:
      box. each strand is begun at a golden-ratio fraction of its length and traced in 9 s, and the
      strands are started 0.05 s apart in the order of the file, hence the last starts after about 1.6 s. each family is ramped in e through viridis at the left and plasma at the right -->
 <section class="figure" data-allow="notes">
-  <div class="backdrop" data-trajectories="backdrops/broucke-families.js" data-trajectories-select="frame=pulsating,begin=golden,thin=1,branch=periapsis; frame=pulsating,begin=golden,thin=1,e<0.6" data-trajectories-color="family" data-trajectories-ramp="e" data-trajectories-colormap="viridis" data-duration="9" data-stagger="0.08" data-live data-cx="1.445" data-cy="0" data-half="2.88" style="width: 960px"></div>
-  <div class="backdrop" data-trajectories="backdrops/broucke-families.js" data-trajectories-select="frame=inertial,begin=golden,thin=1" data-trajectories-color="family" data-trajectories-ramp="e" data-trajectories-colormap="plasma" data-duration="9" data-stagger="0.08" data-live data-cx="-0.124" data-cy="0" data-half="2.66" style="left: 960px; width: 960px"></div>
+  <div class="backdrop" data-trajectories="src/backdrops/broucke-families.js" data-trajectories-select="frame=pulsating,begin=golden,thin=1,branch=periapsis; frame=pulsating,begin=golden,thin=1,e<0.6" data-trajectories-color="family" data-trajectories-ramp="e" data-trajectories-colormap="viridis" data-duration="9" data-stagger="0.08" data-live data-cx="1.445" data-cy="0" data-half="2.88" style="width: 960px"></div>
+  <div class="backdrop" data-trajectories="src/backdrops/broucke-families.js" data-trajectories-select="frame=inertial,begin=golden,thin=1" data-trajectories-color="family" data-trajectories-ramp="e" data-trajectories-colormap="plasma" data-duration="9" data-stagger="0.08" data-live data-cx="-0.124" data-cy="0" data-half="2.66" style="left: 960px; width: 960px"></div>
   <h2>Presentation outline</h2>
   <p class="caption" style="width: 800px; translate: 585px 0px">This presentation will cover dynamical systems fundamentals on models, periodic orbits, bifurcations, leading to a reproduction of the periodic orbit families and bifurcation diagrams of Broucke 1969.</p>
   <p class="caption right fragment" data-fragment-index="1" style="translate: 32px -660px"><br></p>
@@ -185,13 +185,13 @@ html[data-theme="light"] { --member-1: #c4c2bb; --member-2: #aeaca5; --member-3:
     <h2>Three-body models </h2>
     <ul class="outline" data-auto></ul>
   </div>
-  <div class="backdrop" data-trajectories="backdrops/broucke-families.js" data-trajectories-select="family=7,frame=pulsating,begin=ray,thin=1,e<0.85" data-trajectories-color="family" data-trajectories-ramp="e" data-trajectories-colormap="viridis" data-stagger="0.6" data-duration="3"></div>
+  <div class="backdrop" data-trajectories="src/backdrops/broucke-families.js" data-trajectories-select="family=7,frame=pulsating,begin=ray,thin=1,e<0.85" data-trajectories-color="family" data-trajectories-ramp="e" data-trajectories-colormap="viridis" data-stagger="0.6" data-duration="3"></div>
   <aside class="notes">
     <p>Step 0: I start from the circular problem, and then add only what is changed in the elliptic problem. The drawing at right is family 7 in the rotating-pulsating frame, colored by e through viridis, as in my figures.</p>
   </aside>
 </section>
 
-<!-- 4, about 1.5 min. the diagram at right is drawn by demos/cr3bp-frame/cr3bp-frame.js, at the mass
+<!-- 4, about 1.5 min. the diagram at right is drawn by src/demos/cr3bp-frame.js, at the mass
      ratio of data-mu, 0.2, so that the circle of the primary can be seen, and its stage is set by
      data-cr3bp-stage of the fragments -->
 <section>
@@ -315,7 +315,7 @@ html[data-theme="light"] { --member-1: #c4c2bb; --member-2: #aeaca5; --member-3:
     <h2>Families of periodic orbits</h2>
     <ul class="outline" data-auto></ul>
   </div>
-  <div class="backdrop" data-trajectories="backdrops/broucke-families.js" data-trajectories-select="family=8,frame=pulsating,begin=ray,thin=1,branch=periapsis; family=8,frame=pulsating,begin=ray,thin=1,e<0.7" data-trajectories-color="family" data-trajectories-ramp="e" data-trajectories-colormap="viridis" data-stagger="0.6" data-duration="3"></div>
+  <div class="backdrop" data-trajectories="src/backdrops/broucke-families.js" data-trajectories-select="family=8,frame=pulsating,begin=ray,thin=1,branch=periapsis; family=8,frame=pulsating,begin=ray,thin=1,e<0.7" data-trajectories-color="family" data-trajectories-ramp="e" data-trajectories-colormap="viridis" data-stagger="0.6" data-duration="3"></div>
   <aside class="notes">
     <p>Step 0: Next I show how I find one periodic orbit, how I continue it into a family, and how I tell whether it is stable. The drawing at right is family 8 in the rotating-pulsating frame, colored by e through viridis, as in my figures.</p>
   </aside>
@@ -490,7 +490,7 @@ html[data-theme="light"] { --member-1: #c4c2bb; --member-2: #aeaca5; --member-3:
      shown in its place at steps 5 and 6. steps 7 and 8 prove that the multipliers come in reciprocal
      pairs, steps 9 to 11 give the multiplier 1 along the orbit, and step 12 the four multipliers of
      the planar CR3BP. the surface is the bundle of the block id="eigendirections", written by
-     data/lyapunov/eigendirections.py --deck: an L1 Lyapunov orbit at C = 3.05 in (x, y, ydot). a
+     src/data/lyapunov/eigendirections.py --deck: an L1 Lyapunov orbit at C = 3.05 in (x, y, ydot). a
      point is shown at x0 in an empty blue ring at step 9, with a blue arrow along the orbit at step
      10, and from step 11 it is moved around the orbit once every 6 s, at the times of the block. at
      the end of its first period the ring is filled, and "so lambda_1 = 1" is faded in with it. the
@@ -604,9 +604,9 @@ html[data-theme="light"] { --member-1: #c4c2bb; --member-2: #aeaca5; --member-3:
 
 <!-- 15, about 1.5 min. the L1 Lyapunov family of the dylan-core demonstration script
      lyapunov_family_stability_diagram.py, computed with data/lyapunov/lyapunov_family_dylan.py. the
-     orbit figure is drawn by figures/draw_lyapunov_figures.py, and at step 1 it is flown to the space
+     orbit figure is drawn by src/figures/draw_lyapunov_figures.py, and at step 1 it is flown to the space
      under the sentence as the bundle of the block id="family-orbits", written by
-     data/lyapunov/family_orbits.py --deck, whose members are traced with the clock. the plot of the block id="lyapunov", written by demos/stability/build.py
+     src/data/lyapunov/family_orbits.py --deck, whose members are traced with the clock. the plot of the block id="lyapunov", written by demos/stability/build.py
      --deck, is shown right of it. its four panels are placed by their cells and moved by one clock,
      which is started at step 2, at which C is colored. in the lower row are the bifurcation diagram
      of the pitchfork, z0 against C with the Halo branches of data/lyapunov/l1-halo.json, and k2
@@ -640,7 +640,7 @@ html[data-theme="light"] { --member-1: #c4c2bb; --member-2: #aeaca5; --member-3:
     <h2>Broucke 1969 reproduction</h2>
     <ul class="outline" data-auto></ul>
   </div>
-  <div class="backdrop" data-trajectories="backdrops/broucke-families.js" data-trajectories-select="family=11,frame=pulsating,begin=ray,thin=1" data-trajectories-color="family" data-trajectories-ramp="e" data-trajectories-colormap="viridis" data-stagger="0.6" data-duration="3"></div>
+  <div class="backdrop" data-trajectories="src/backdrops/broucke-families.js" data-trajectories-select="family=11,frame=pulsating,begin=ray,thin=1" data-trajectories-color="family" data-trajectories-ramp="e" data-trajectories-colormap="viridis" data-stagger="0.6" data-duration="3"></div>
   <aside class="notes">
     <p>Step 0: Now the reproduction of families 7, 8, and 11 of Broucke 1969 in DyLAN. For each family, first the orbits and then their stability, and last the families in tycho and the calls in PyDyLAN. The drawing at right is family 11 in the rotating-pulsating frame, colored by e through viridis, as in my figures.</p>
   </aside>
@@ -786,7 +786,7 @@ html[data-theme="light"] { --member-1: #c4c2bb; --member-2: #aeaca5; --member-3:
      plot to the tab of one branch and plays it once, and every crossing of k = 2, k = -2, or
      k1 = k2 is marked by a ring with the name of its bifurcation. the text of each family is swapped
      in at its first step. Broucke's sentence on the divergence at e = 0.454 is cut from page 1009 of
-     the AIAA paper by figures/crop_broucke.py -->
+     the AIAA paper by src/figures/crop_broucke.py -->
 <section class="narrow" data-allow="notes">
   <h2>Bifurcations of Broucke&rsquo;s families</h2>
   <p>Each orbit is a point \((a_1, a_2)\), and each family starts on \(k = 2\) at \(e = 0\).</p>
@@ -846,7 +846,7 @@ html[data-theme="light"] { --member-1: #c4c2bb; --member-2: #aeaca5; --member-3:
 </section>
 
 <!-- 23, about 1 min. DyLAN text: leave this slide out of every review outside Anthropic. the code
-     between the markers is data/pydylan_calls_dylan.py without its docstring and its blank lines,
+     between the markers is src/data/pydylan_calls_dylan.py without its docstring and its blank lines,
      written by build_sections.py, with one group of lines per step in data-line-numbers, colored and
      stepped through by the highlight plugin of reveal.js -->
 <section class="wide" data-allow="notes">
@@ -954,11 +954,11 @@ print(family[last].parameter_value, point.first_coefficient, point.second_coeffi
 </section>
 
 <!-- 25, appendix. the mass-ratio bridge of DYLAN-533, family 7 from apoapsis to family 8 from apoapsis,
-     drawn by data/bridge/draw_bridge.py -->
+     drawn by src/data/bridge/draw_bridge.py -->
 <section class="figure" data-allow="notes">
   <div class="plate" style="translate: 90px -6px" data-locked>
-    <video class="for-dark" src="data/bridge/bridge-dark.mp4" poster="data/bridge/bridge-dark.png" muted loop data-autoplay style="width: 1499px"></video>
-    <video class="for-light" src="data/bridge/bridge-light.mp4" poster="data/bridge/bridge-light.png" muted loop data-autoplay style="width: 1499px"></video>
+    <video class="for-dark" src="videos/bridge/bridge-dark.mp4" poster="videos/bridge/bridge-dark.png" muted loop data-autoplay style="width: 1499px"></video>
+    <video class="for-light" src="videos/bridge/bridge-light.mp4" poster="videos/bridge/bridge-light.png" muted loop data-autoplay style="width: 1499px"></video>
   </div>
   <h2 style="width: 1413px">Appendix: mass ratio continuation in the ER3BP</h2>
   <aside class="notes">
@@ -993,10 +993,10 @@ print(family[last].parameter_value, point.first_coefficient, point.second_coeffi
 <script src="theme/vendor/reveal/reveal.js"></script>
 <script src="theme/vendor/reveal/notes.js"></script>
 <script src="theme/vendor/reveal/highlight.js"></script>
-<script src="vendor/tycho/tycho.js"></script>
+<script src="src/vendor/tycho/tycho.js"></script>
 <script src="theme/vendor/three/three.js"></script>
 <script src="theme/beeson.js"></script>
-<script src="demos/cr3bp-frame/cr3bp-frame.js"></script>
+<script src="src/demos/cr3bp-frame.js"></script>
 <!-- a 45 min talk. the appendix after the closing slide is left out of the count and of the pacing -->
 <script>Beeson.start({ totalTime: 2700 });</script>
 <script>

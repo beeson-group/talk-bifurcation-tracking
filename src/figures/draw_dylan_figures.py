@@ -15,7 +15,7 @@ In dark mode the dark end of each colormap is cut until every color has a contra
 the background of the slide, and the range is moved toward the light end by the same amount. In
 light mode and on paper the ranges are those of DYLAN-504. Run it as
 
-    uv run --with matplotlib,numpy python figures/draw_dylan_figures.py <archive.npz> <output folder>
+    uv run --with matplotlib,numpy python src/figures/draw_dylan_figures.py <archive.npz> <output folder>
 
 with LaTeX on the path, e.g. /Library/TeX/texbin on the Mac.
 """
@@ -30,7 +30,7 @@ mpl.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 
-STYLES = pathlib.Path(__file__).resolve().parents[1] / "styles"
+STYLES = pathlib.Path(__file__).resolve().parents[2] / "styles"
 WIDTH_INCHES = 6.4
 DPI = 2400 / WIDTH_INCHES  # every figure is 2400 px wide
 ORBIT_HEIGHT_INCHES = 5.2

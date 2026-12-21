@@ -21,7 +21,7 @@ drawing can be thinned to half its members. The samples of a member are kept joi
 at least one every MAX_STEP of true anomaly, and more wherever a stored sample is farther than
 TOLERANCE from the chord between two kept samples in either frame. Each record is given a clock t by clock_of(), from 0 to 1
 in proportion to the length along its polyline and eased over the fraction EASE of the length at each
-end, hence every strand is traced in the same time at an even pace. The result is written next to this script to broucke-families.json, and to
+end, hence every strand is traced in the same time at an even pace. The result is written to ../../data/broucke-families.json, and next to this script to
 broucke-families.js, i.e. the same JSON wrapped in Beeson.trajectories( and ); for a deck opened from the
 disk.
 
@@ -427,9 +427,9 @@ def main():
         "families": records_of(members),
         "bodies": bodies_of(members, tree),
     }
-    OUTPUT.with_suffix(".json").write_text(json.dumps(document, separators=(",", ":")) + "\n")
+    (OUTPUT.parents[2] / "data" / "broucke-families.json").write_text(json.dumps(document, separators=(",", ":")) + "\n")
     OUTPUT.with_suffix(".js").write_text(written(document))
-    for path in (OUTPUT.with_suffix(".json"), OUTPUT.with_suffix(".js")):
+    for path in (OUTPUT.parents[2] / "data" / "broucke-families.json", OUTPUT.with_suffix(".js")):
         print(f"wrote {len(document['families'])} polylines to {path} ({path.stat().st_size / 1e6:.2f} MB)")
 
 

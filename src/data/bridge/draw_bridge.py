@@ -8,9 +8,9 @@ ydot0 of the four bridges are drawn against the mass ratio, with Broucke's rows 
 8A at the two ends. Between the 26 members of a bridge the orbit is interpolated linearly in the
 mass ratio, point by point along the arc length. Run it as
 
-    uv run --with matplotlib,numpy python data/bridge/draw_bridge.py <archive.npz> <output folder>
+    uv run --with matplotlib,numpy python src/data/bridge/draw_bridge.py <archive.npz> <output folder>
 
-with ffmpeg on the path. It writes bridge-dark.mp4, bridge-light.mp4, and a poster PNG of the last
+with ffmpeg on the path. It writes ../../../videos/bridge/bridge-dark.mp4, ../../../videos/bridge/bridge-light.mp4, and a poster PNG of the last
 frame for each, 1920 by 1080 px, 20 s at 30 frames per second, H.264.
 """
 
@@ -25,7 +25,7 @@ mpl.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 
-STYLES = pathlib.Path(__file__).resolve().parents[2] / "styles"
+STYLES = pathlib.Path(__file__).resolve().parents[3] / "styles"
 WIDTH, HEIGHT, FPS = 1920, 1080, 30
 # in frames: the hold on family 7A, the continuation, and the hold on family 8A
 HOLD_START, MORPH, HOLD_END = 45, 450, 105

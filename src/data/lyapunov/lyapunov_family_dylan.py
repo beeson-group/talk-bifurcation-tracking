@@ -8,9 +8,9 @@ find_bifurcation_energy(). The drawn orbits are the members chosen as in draw_or
 integrated over one period with RK4 as there. Run it with the venv of DyLAN and the builds of
 vestini/master on the path:
 
-    <python of DyLAN> data/lyapunov/lyapunov_family_dylan.py data/lyapunov/l1-lyapunov.json
+    <python of DyLAN> src/data/lyapunov/lyapunov_family_dylan.py data/lyapunov/l1-lyapunov.json
 
-It writes one JSON document, read by demos/stability/build.py and figures/draw_lyapunov_figures.py,
+It writes one JSON document, read by demos/stability/build.py and src/figures/draw_lyapunov_figures.py,
 which do not import DyLAN. The fields are described under its key readme.
 """
 

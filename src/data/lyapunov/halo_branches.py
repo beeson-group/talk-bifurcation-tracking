@@ -16,7 +16,7 @@ from a pair near 1 by the eigenvalues. With the trivial pair divided out, a1 = 2
 a2 = s2 + 2 a1 - 1, where s2 is the sum of the principal 2 by 2 minors of M, and the indices are
 the roots of k^2 + a1 k + a2 - 2 = 0. Run it as
 
-    uv run --with numpy,scipy python data/lyapunov/halo_branches.py data/lyapunov/l1-lyapunov.json
+    uv run --with numpy,scipy python src/data/lyapunov/halo_branches.py data/lyapunov/l1-lyapunov.json
 
 which writes data/lyapunov/l1-halo.json, read by demos/stability/build.py.
 """
