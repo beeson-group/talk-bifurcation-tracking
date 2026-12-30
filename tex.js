@@ -1,6 +1,6 @@
 window.beesonTex = {
   "macros": {
-    "Ut": "\\tilde{U}",
+    "Ut": "U",
     "ecth": "1 + e\\cos\\theta",
     "DXF": "\\boldsymbol{D}_{\\boldsymbol{X}}\\boldsymbol{F}",
     "coloneqq": "\\mathrel{\\vcenter{:}}=",

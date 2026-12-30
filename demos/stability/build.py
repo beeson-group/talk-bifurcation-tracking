@@ -523,7 +523,7 @@ def index_text(name, k):
     if abs(k.imag) < 1e-9:
         return f'${name} = {fmt(k.real)}$'
     sign = '+' if k.imag >= 0 else '-'
-    return rf'${name} = {fmt(k.real)} {sign} {fmt(abs(k.imag))}\mathrm{{i}}$'
+    return rf'${name} = {fmt(k.real)} {sign} {fmt(abs(k.imag))}\mathrm{{j}}$'
 
 
 def crossings(frames):
@@ -1132,7 +1132,7 @@ def multiplier_text(name, z):
     below the last digit shown."""
     if abs(z.imag) < 5e-5:
         return rf'${name} = {z.real:.4f}$'
-    return rf"${name} = {z.real:.4f} {'+' if z.imag > 0 else '-'} {abs(z.imag):.4f}\,i$"
+    return rf"${name} = {z.real:.4f} {'+' if z.imag > 0 else '-'} {abs(z.imag):.4f}\,\mathrm{{j}}$"
 
 
 def lyapunov_plot():
@@ -1318,7 +1318,7 @@ SHORT, LONG = 'violet', 'blue'
 def routh_eigenvalues(mu):
     """The planar eigenvalues of L4 in the upper half plane, as the short-period one and the
     long-period one below the Routh value, and above it as lam and -conj(lam), with Re(lam) > 0.
-    They are the roots of alpha^4 + alpha^2 + 27/4 mu (1 - mu) = 0."""
+    They are the roots of eta^4 + eta^2 + 27/4 mu (1 - mu) = 0."""
     disc = cmath.sqrt(1 - 27 * mu * (1 - mu))
     roots = [cmath.sqrt((-1 + s * disc) / 2) for s in (1, -1)]
     roots = [z if z.imag >= 0 else -z for z in roots]
@@ -1389,7 +1389,7 @@ def routh_plot():
     upper = lambda j: [[sig(f['rhos'][j].real), sig(f['rhos'][j].imag)] for f in frames]
     lower = lambda j: [[sig(f['rhos'][j].real), sig(-f['rhos'][j].imag)] for f in frames]
     meet = cmath.exp(ROUTH_TIME * 1j / math.sqrt(2))
-    lam_text = lambda z: (rf'${z.imag:.4f}\,i$' if abs(z.real) < 5e-5 else f'${z.real:.4f} + {z.imag:.4f}\\,i$')
+    lam_text = lambda z: (rf'${z.imag:.4f}\,\mathrm{{j}}$' if abs(z.real) < 5e-5 else f'${z.real:.4f} + {z.imag:.4f}\\,\\mathrm{{j}}$')
     trace = lambda ident, tone: {'id': ident, 'panel': 'circle', 'kind': 'trace', 'tone': tone, 'width': 4, 'size': 14, 'fade': 2.5}
     row = lambda n: {'panel': 'circle', 'kind': 'label', 'anchor': 'end', 'dx': -12, 'dy': 34 + 40 * n}
     return {
@@ -1420,8 +1420,8 @@ def routh_plot():
                 'long-lower': {'points': lower(1), 'tones': tones[1]},
                 'meet': [{'frame': routh, 'text': r'$\mu_R$', 'at': [sig(meet.real), sig(meet.imag)]},
                          {'frame': routh, 'text': '', 'at': [sig(meet.real), sig(-meet.imag)]}],
-                'lshort': {'at': corner, 'text': [rf"$\alpha_1 = {lam_text(f['lams'][0])[1:]}" for f in frames]},
-                'llong': {'at': corner, 'text': [rf"$\alpha_2 = {lam_text(f['lams'][1])[1:]}" for f in frames]},
+                'lshort': {'at': corner, 'text': [rf"$\eta_1 = {lam_text(f['lams'][0])[1:]}" for f in frames]},
+                'llong': {'at': corner, 'text': [rf"$\eta_2 = {lam_text(f['lams'][1])[1:]}" for f in frames]},
                 'path': path,
                 'marked': [{'frame': earth, 'text': 'Earth–Moon', 'at': path[earth]},
                            {'frame': routh, 'text': r'$\mu_R$', 'at': path[routh]}],
@@ -1455,7 +1455,7 @@ def l1_jacobian(mu):
 def saddle_plot():
     """The plot of the appendix slide on linear stability, in km about L1 of the Earth-Moon CR3BP,
     moved by the clock of the linearized planar flow. With the eigenvalues +-lam (real) and +-i om
-    of the Jacobian, an eigenvector of alpha is (1, s, alpha, alpha s) with s = (alpha^2 - a)/(2 alpha),
+    of the Jacobian, an eigenvector of eta is (1, s, eta, eta s) with s = (eta^2 - a)/(2 eta),
     hence the unstable and stable lines have the slopes s and -s in the plane, and the center is an
     ellipse with the semi-axes 1 and |s| along x and y. The traces are sums A e^(lam tau) of the
     unstable direction and B e^(-lam tau) of the stable one, for tau from -T/2 to T/2."""
@@ -1502,11 +1502,11 @@ def saddle_plot():
         ],
         'labels': [
             {'id': 'l1-name', 'at': [0, 0], 'text': r'$\mathcal{L}_1$', 'tone': 'text', 'anchor': 'start', 'dx': 14, 'dy': 8},
-            {'id': 'unstable-name', 'at': [-edge, round(slope * -edge)], 'text': rf'$\alpha = {lam:.3f}$',
+            {'id': 'unstable-name', 'at': [-edge, round(slope * -edge)], 'text': rf'$\eta = {lam:.3f}$',
              'tone': 'accent', 'anchor': 'start', 'dx': 4, 'dy': -18},
-            {'id': 'stable-name', 'at': [edge, round(-slope * edge)], 'text': rf'$\alpha = -{lam:.3f}$',
+            {'id': 'stable-name', 'at': [edge, round(-slope * edge)], 'text': rf'$\eta = -{lam:.3f}$',
              'tone': 'violet', 'anchor': 'end', 'dx': -4, 'dy': -18},
-            {'id': 'center-name', 'at': [0, round(ex * stretch)], 'text': rf'$\alpha = \pm {om:.3f}\,i$',
+            {'id': 'center-name', 'at': [0, round(ex * stretch)], 'text': rf'$\eta = \pm {om:.3f}\,\mathrm{{j}}$',
              'tone': 'blue', 'anchor': 'start', 'dx': 16, 'dy': -14},
         ],
     }
@@ -1563,7 +1563,7 @@ def main():
         saddle = json.dumps(saddle, separators=(',', ':'), ensure_ascii=False)
         inject(args.deck, saddle, 'saddle')
         print(f'{len(saddle) / 1e3:.0f} kB of JSON for the block id="saddle", with L1 at x = {at["x"]:.6f}, '
-              f'alpha = +-{at["lam"]:.4f} and +-{at["om"]:.4f} i, slopes +-{at["slope"]:.4f}, ellipse {at["stretch"]:.4f}')
+              f'eta = +-{at["lam"]:.4f} and +-{at["om"]:.4f} i, slopes +-{at["slope"]:.4f}, ellipse {at["stretch"]:.4f}')
     for name, members in dropped.items():
         if members:
             es = ', '.join(f"{m['e']:g}" for m in members)
