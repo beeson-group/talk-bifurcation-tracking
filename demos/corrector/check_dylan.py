@@ -96,7 +96,7 @@ def elliptic_solve(earth, moon, seed, e, theta0, revolutions=1):
     orbit.set_differential_corrector_information(
         np.array([EL.x, EL.vy]), np.array([EL.x, EL.z, EL.vy, EL.vz]), np.zeros(6), 6, 50, 1.0, 1e-12, False
     )
-    orbit.integration_tolerance = TOLERANCE
+    orbit.integrator_tolerance = TOLERANCE
     orbit.initial_true_anomaly = theta0
     info = orbit.get_continuation_parameters()
     info.continuation_method = dc.enum.ContinuationMethod.natural_parameter

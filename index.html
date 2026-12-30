@@ -868,7 +868,7 @@ orbit = dc.periodic_orbit.EllipticPeriodicOrbit(dc.eom.ER3BP(earth, moon, 0.46),
 orbit.set_differential_corrector_information(
     np.array([el.x, el.vy]), np.array([el.x, el.z, el.vy, el.vz]), np.zeros(6), 6, 50, 1.0, 1e-10, False
 )
-orbit.integration_tolerance = 1e-12
+orbit.integrator_tolerance = 1e-12
 
 info = orbit.get_continuation_parameters()
 info.continuation_method = dc.enum.ContinuationMethod.pseudo_arc_length
@@ -880,7 +880,7 @@ orbit.solve_for_orbit()
 family = orbit.get_orbit_family()
 last = len(family) - 1
 eom = dc.eom.ER3BP(earth, moon, family[last].parameter_value)
-stability = family.compute_member_stability(last, eom, integration_tolerance=1e-12)
+stability = family.compute_member_stability(last, eom, integrator_tolerance=1e-12)
 point = stability.horizontal
 
 print(family[last].parameter_value, point.first_coefficient, point.second_coefficient, point.region)</code></pre>

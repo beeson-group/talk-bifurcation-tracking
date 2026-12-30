@@ -142,7 +142,7 @@ def branch_document(family_number, seed, mass_ratio, branch, initial_true_anomal
     for index in range(len(family)):
         member = family[index]
         system = pydylancore.eom.ER3BP(earth, moon, member.parameter_value)
-        stability = family.compute_member_stability(index, system, integration_tolerance=INTEGRATION_TOLERANCE)
+        stability = family.compute_member_stability(index, system, integrator_tolerance=INTEGRATION_TOLERANCE)
         record, check = stability_record(stability)
         members.append(
             {
@@ -288,7 +288,7 @@ class HalfPeriodShooting:
         family.add_member(member)
         system = pydylancore.eom.ER3BP(self.earth, self.moon, float(u[2]))
         return family.compute_member_stability(
-            0, system, number_of_trivial_unit_multipliers=0, initial_time=0.0, integration_tolerance=INTEGRATION_TOLERANCE
+            0, system, number_of_trivial_unit_multipliers=0, initial_time=0.0, integrator_tolerance=INTEGRATION_TOLERANCE
         )
 
     def k1(self, u):
@@ -372,7 +372,7 @@ def class_fold_of_family_11():
         1e-10,
         False,
     )
-    orbit.integration_tolerance = INTEGRATION_TOLERANCE
+    orbit.integrator_tolerance = INTEGRATION_TOLERANCE
     orbit.initial_true_anomaly = 0.0
     info = orbit.get_continuation_parameters()
     info.continuation_method = pydylancore.enum.ContinuationMethod.pseudo_arc_length
