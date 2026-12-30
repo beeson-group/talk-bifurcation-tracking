@@ -228,7 +228,7 @@ html[data-theme="light"] { --member-1: #c4c2bb; --member-2: #aeaca5; --member-3:
 <section data-allow="notes">
   <h2>CR3BP equations of motion</h2>
   <p>The system is <strong>Hamiltonian</strong>:</p>
-  <div class="math fragment" data-fragment-index="1">\[\begin{aligned} H &= \class{hl-u}{\Ut} + \tfrac{1}{2}\|\dot{\boldsymbol x}\|_2^2 \\ &= \class{hl-g}{-\left(\frac{1-\mu}{\rho_1} + \frac{\mu}{\rho_2}\right)} \class{hl-c}{{} - \tfrac{1}{2}\left(x^2 + y^2\right)} \\ &\phantom{{}={}} + \tfrac{1}{2}\left(\dot x^2 + \dot y^2 + \dot z^2\right),\end{aligned}\]</div>
+  <div class="math fragment" data-fragment-index="1">\[\begin{aligned} H &= \class{hl-u}{\Ut} + \tfrac{1}{2}\|\dot{\boldsymbol r}\|_2^2 \\ &= \class{hl-g}{-\left(\frac{1-\mu}{\rho_1} + \frac{\mu}{\rho_2}\right)} \class{hl-c}{{} - \tfrac{1}{2}\left(x^2 + y^2\right)} \\ &\phantom{{}={}} + \tfrac{1}{2}\left(\dot x^2 + \dot y^2 + \dot z^2\right),\end{aligned}\]</div>
   <p class="small"><span class="fragment" data-fragment-index="2" data-highlight="hl-g hl-gw" data-tone="blue" data-surface-state="gravitational">where the first term is the <span class="hl-gw">gravitational potential</span>,</span> <span class="fragment" data-fragment-index="3" data-highlight="hl-c hl-cw" data-tone="red" data-surface-state="centrifugal">the second the <span class="hl-cw">centrifugal potential</span>,</span> <span class="fragment" data-fragment-index="4" data-highlight="hl-g hl-c hl-u hl-uw" data-tone="violet" data-surface-state="effective">and their sum the <span class="hl-uw">effective potential</span> \(\class{hl-u}{\Ut}\).</span></p>
   <p class="fragment" data-fragment-index="5" data-unhighlight="hl-gw hl-cw">The equations of motion are</p>
   <div class="math fragment" data-fragment-index="6">\[\ddot x \class{hl-cor}{{} - 2\dot y} = -\partial_x \class{hl-u}{\Ut}, \quad \ddot y \class{hl-cor}{{} + 2\dot x} = -\partial_y \class{hl-u}{\Ut}, \quad \ddot z = -\partial_z \class{hl-u}{\Ut},\]</div>
@@ -244,7 +244,7 @@ html[data-theme="light"] { --member-1: #c4c2bb; --member-2: #aeaca5; --member-3:
 <section data-allow="notes">
   <h2>CR3BP equilibrium points</h2>
   <p>The system has \(5\) equilibrium points, which satisfy</p>
-  <div class="math fragment" data-fragment-index="1" data-surface-state="extrema" style="display: flex; justify-content: center">\[\nabla_{\boldsymbol x}\Ut = \boldsymbol 0.\]</div>
+  <div class="math fragment" data-fragment-index="1" data-surface-state="extrema" style="display: flex; justify-content: center">\[\nabla_{\boldsymbol r}\Ut = \boldsymbol 0.\]</div>
   <div class="pair">
     <div class="fragment" data-fragment-index="2" data-surface-state="extrema" data-surface-points="L1 L2 L3">
       <p class="small">Collinear, Earth–Moon \(\mu\)</p>
@@ -286,7 +286,7 @@ html[data-theme="light"] { --member-1: #c4c2bb; --member-2: #aeaca5; --member-3:
   <ul style="translate: -34px 70px">
     <li class="fragment" data-fragment-index="5">In \((x, y)\), the equations of motion become</li>
   </ul>
-  <div class="math fragment" data-fragment-index="6" data-keep="9" style="font-size: 0.88em; translate: -34px 70px">\[\class{was}{\begin{pmatrix}\ddot x - 2\dot y\\ \ddot y + 2\dot x\end{pmatrix} = -\nabla_{\boldsymbol x}\Ut} \;\longrightarrow\; \begin{pmatrix}\class{hl-prime}{x''} - 2\class{hl-prime}{y'}\\ \class{hl-prime}{y''} + 2\class{hl-prime}{x'}\end{pmatrix} = -\frac{\nabla_{\boldsymbol x}\Ut}{\class{hl-factor}{\ecth}}.\]</div>
+  <div class="math fragment" data-fragment-index="6" data-keep="9" style="font-size: 0.88em; translate: -34px 70px">\[\class{was}{\begin{pmatrix}\ddot x - 2\dot y\\ \ddot y + 2\dot x\end{pmatrix} = -\nabla_{\boldsymbol r}\Ut} \;\longrightarrow\; \begin{pmatrix}\class{hl-prime}{x''} - 2\class{hl-prime}{y'}\\ \class{hl-prime}{y''} + 2\class{hl-prime}{x'}\end{pmatrix} = -\frac{\nabla_{\boldsymbol r}\Ut}{\class{hl-factor}{\ecth}}.\]</div>
   <span class="fragment" data-fragment-index="7" data-highlight="hl-prime" data-tone="violet"></span>
   <span class="fragment" data-fragment-index="8" data-highlight="hl-factor"></span>
   <ul style="translate: -34px 70px">
